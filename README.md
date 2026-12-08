@@ -1,11 +1,13 @@
-# Elevate Downloads
+# Elevate downloads
 
-Public release distribution repository for **Elevate — Personal Logbook & Habit Tracker**.
+Public installer releases for Elevate, a personal logbook and habit tracker.
 
-Download the latest installers from the [Releases](https://github.com/LiamBiton/elevate-download/releases/latest) page or directly from the Elevate website's **Get app** button:
+Open the [latest release](https://github.com/LiamBiton/elevate-download/releases/latest) or click **Get app** inside the Elevate web app to download an installer for your device.
 
-- **Windows:** `.exe` installer / `.msi` package (`x64`)
-- **macOS:** Universal `.dmg` (Apple Silicon M-series & Intel)
-- **Linux:** `.AppImage` / `.deb` (`x86_64`)
-- **Android:** `.apk` (native shell with CalDAV sync & offline backups)
-- **iPhone / iPad:** Install directly from Safari via **Share → Add to Home Screen**
+Available packages:
+
+- Windows x64 uses the `.exe` installer or `.msi` package.
+- macOS uses the universal `.dmg` for Apple Silicon and Intel Macs.
+- Linux x86_64 uses the `.AppImage` bundle or `.deb` package.
+- Android uses the `.apk` package with CalDAV sync and local backups.
+- iPhone and iPad users install Elevate from Safari using Share and Add to Home Screen.
